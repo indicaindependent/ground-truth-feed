@@ -19,6 +19,8 @@ export async function onRequestGet({ request, env }) {
     const r = await env.ASSETS.fetch(new URL("/feeds/" + rkey + ".json", u.origin));
     data = r.ok ? await r.json() : { feed: [] };
   }
+  const POST = /^at:\/\/did:[a-z0-9]+:[A-Za-z0-9._:%-]+\/app\.bsky\.feed\.post\/[A-Za-z0-9]+$/;
+  data.feed = data.feed.filter(x => x && typeof x.post === "string" && POST.test(x.post)).slice(0, 1000);
   const limit = Math.min(Math.max(parseInt(u.searchParams.get("limit") || "30", 10) || 30, 1), 100);
   const start = Math.max(parseInt(u.searchParams.get("cursor") || "0", 10) || 0, 0);
   const page = data.feed.slice(start, start + limit);

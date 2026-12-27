@@ -11,11 +11,13 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with: { persist-credentials: false }   # build step runs without the write token
       - name: Build feeds from the public Bluesky API
         env: { FEED_OWNER_DID: "did:plc:qih233gyc6kya4ovlqw7f27m" }   # @indica.osintnet.uk (public)
         run: python3 build_feed.py
       - name: Publish post lists to the feed-data branch
         # The feed server reads this branch. One commit, replaced each run, so history stays small.
+        env: { GH_TOKEN: "${{ github.token }}" }   # only this step gets push rights
         run: |
           cp feed/feeds/*.json feed/status.json "$RUNNER_TEMP/"
           git config user.name "ground-truth-feed bot"
@@ -24,4 +26,4 @@ jobs:
           git rm -rq --cached . && rm -rf -- * .github .gitignore
           cp "$RUNNER_TEMP"/*.json .
           git add *.json && git commit -qm "Feed lists $(date -u +%FT%TZ)"
-          git push -fq origin feed-data
+          git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)" push -fq origin feed-data
