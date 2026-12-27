@@ -1,0 +1,9 @@
+/xrpc/*
+  Content-Type: application/json
+  Access-Control-Allow-Origin: *
+/.well-known/*
+  Content-Type: application/json
+/feeds/*
+  Content-Type: application/json
+/status.json
+  Content-Type: application/json
