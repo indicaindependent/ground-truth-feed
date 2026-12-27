@@ -1,0 +1,8 @@
+{
+ "name": "ground-truth-feed",
+ "private": true,
+ "description": "Pinned publish tool for CI",
+ "devDependencies": {
+  "wrangler": "4.86.0"
+ }
+}

@@ -16,13 +16,14 @@ def get(u):
         except Exception: return None
 now = datetime.datetime.now(datetime.timezone.utc)
 members = json.load(open("members.json"))["members"]
+BLOCK = set(json.load(open("blocklist.json"))["posts"])   # takedown list: post URIs pulled without removing the member
 out = {k: [] for k in FEEDS}
 for m in members:
     r = get(API + "app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=%d&actor=%s" % (PER_MEMBER, urllib.parse.quote(m["did"])))
     for item in (r or {}).get("feed", []):
         if item.get("reason"): continue                                  # skip reposts
         p = item["post"]
-        if p["author"]["did"] != m["did"]: continue
+        if p["author"]["did"] != m["did"] or p["uri"] in BLOCK: continue
         if {l["val"] for l in p.get("labels", []) + p["author"].get("labels", [])} & BAD: continue
         t = datetime.datetime.fromisoformat(p["indexedAt"].replace("Z", "+00:00"))
         if (now - t).days > MAX_AGE_DAYS: continue

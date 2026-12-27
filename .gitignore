@@ -4,3 +4,4 @@ feed/xrpc/
 feed/status.json
 __pycache__/
 feed/.wrangler/
+node_modules/

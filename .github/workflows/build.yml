@@ -22,4 +22,5 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "::notice::Cloudflare secrets not set yet; built but not published."; exit 0; fi
-          cd feed && npx -y wrangler@4.86.0 pages deploy . --project-name ground-truth-feed --branch main --commit-dirty=true
+          npm ci --no-audit --no-fund
+          cd feed && ../node_modules/.bin/wrangler pages deploy . --project-name ground-truth-feed --branch main --commit-dirty=true
