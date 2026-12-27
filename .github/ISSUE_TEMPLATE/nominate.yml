@@ -1,0 +1,16 @@
+name: Nominate an account
+description: Suggest a reporter, researcher or developer for a Ground Truth feed
+title: "Nominate: @handle"
+body:
+  - type: input
+    id: handle
+    attributes: { label: Bluesky handle, placeholder: "@example.bsky.social" }
+    validations: { required: true }
+  - type: dropdown
+    id: feed
+    attributes: { label: Feed, options: [Ground Truth, Independent Commentary] }
+    validations: { required: true }
+  - type: textarea
+    id: evidence
+    attributes: { label: Why they qualify, description: "Link two or three posts that show original reporting, research or evidence. See RULES.md." }
+    validations: { required: true }

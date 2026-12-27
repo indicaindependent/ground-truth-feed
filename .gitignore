@@ -1,0 +1,6 @@
+feed/feeds/
+feed/.well-known/
+feed/xrpc/
+feed/status.json
+__pycache__/
+feed/.wrangler/

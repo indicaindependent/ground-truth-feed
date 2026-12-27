@@ -1,0 +1,205 @@
+{
+ "_note": "Who is in each feed and why. Changes go through a pull request approved by two maintainers. Rules: RULES.md.",
+ "members": [
+  {
+   "handle": "jake200.bsky.social",
+   "did": "did:plc:6td62g32ukfv7y36azjh47l4",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Lowly citizen observer and commentator. No party, only country affiliation. Deep roots in flyover co"
+  },
+  {
+   "handle": "howardbr.bsky.social",
+   "did": "did:plc:bmwdgbbwe77jk2ety6prebrk",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "I\u2019m a healthcare researcher whose grant was disappeared by the orange clown. How is it that the Amer"
+  },
+  {
+   "handle": "hunterw.bsky.social",
+   "did": "did:plc:trqqcu6a3xwkmserqrohveu5",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "Investigative Reporter @ TPM | Author | Words In: The New Yorker, Rolling Stone, Vanity Fair, New Yo"
+  },
+  {
+   "handle": "policyunfiltered.bsky.social",
+   "did": "did:plc:p6wnykuwcyjher23oiz3i5gq",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Policy Analyst \ud83c\udf39 | Labor Leader  YouTube: Policy Unfiltered | Seattle, WA"
+  },
+  {
+   "handle": "dmrh0720.bsky.social",
+   "did": "did:plc:sjxbtopzgse75czunk65jmtp",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Economist still Professing. Interests: politics, religion, LGTBQ, health, demographics, travel, phot"
+  },
+  {
+   "handle": "sigmasavant.bsky.social",
+   "did": "did:plc:efoy4tmhstrhmo3od5aazzhl",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "\ud83c\udff3\ufe0f\u200d\ud83c\udf08, \ud83e\uddd1\u200d\ud83e\uddbcdisabled, \ud83c\udfb8GenX, \ud83c\udfda\ufe0f hikikomori, \ud83c\udfaegamer, \ud83d\udd8b\ufe0fwriter, \ud83e\udd14philosopher, \u269b\ufe0f \ud83d\udde1\ufe0f atheist paladin.  I l"
+  },
+  {
+   "handle": "sholtzma.bsky.social",
+   "did": "did:plc:rqgneb5vjrvtr3ekkzmzwcet",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "former philosophy professor  \ud83c\udde8\ud83c\udde6; father was a poli sci professor"
+  },
+  {
+   "handle": "ds-wen.bsky.social",
+   "did": "did:plc:r7ilhsdmxzxtin2ut6zxpefu",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "\ud83d\udc4b senior data scientist. i do = data science + ai + lifelong learning with a growth mindset "
+  },
+  {
+   "handle": "buchanan.today",
+   "did": "did:plc:v3qidkwdgquq42eikzvtevlp",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Academic, writer and commentator, living on unceded Whadjak Noongar Boodja; Hon Research Fellow (UWA"
+  },
+  {
+   "handle": "premnsikka.bsky.social",
+   "did": "did:plc:v37jbm7ajyevhnygruyftjbc",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "Emeritus Professor. Member, UK House of Lords. If with all your effort and might you do not reach th"
+  },
+  {
+   "handle": "lauratck.bsky.social",
+   "did": "did:plc:7fbhm5rd4u7izvnrmadhs4uw",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "\"It's called the American Dream because you have to be asleep to believe it.\" - George Carlin  Ex-jo"
+  },
+  {
+   "handle": "jodytracks.com",
+   "did": "did:plc:wn7c3svjrzpspuzmlecuqqeo",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "JODY tracks development in your zip code that impacts quality of life  Alerts on Water, Air, Soil, E"
+  },
+  {
+   "handle": "jakubjares.com",
+   "did": "did:plc:n5rdclpbyxbzemdl5wbvlatd",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "Pester & Profiler owner and maintainer. Senior software engineer, developing Testing.Platform, VSTes"
+  },
+  {
+   "handle": "amberspeaks.bsky.social",
+   "did": "did:plc:2ge4sk3ieqw4m7ycj2siujfo",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "Investigative journalist. Trauma-informed. Survivor focused.  Gritty. Breaking News and Politics  Su"
+  },
+  {
+   "handle": "crbeaujolais.bsky.social",
+   "did": "did:plc:2agsik7x4r4ndi2lpnppjk2w",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Senior Uni professor by day. Dog lover. Satirist by night.  My anon account! Wrote satirical novella"
+  },
+  {
+   "handle": "nordicosintmonitor.bsky.social",
+   "did": "did:plc:mgktntdupj6jqv2zomtwmkjh",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "Tilannekuvaa hybridi-, kyber- ja infovaikuttamisesta ja varautumisesta Pohjoismaissa, Baltiassa, It\u00e4"
+  },
+  {
+   "handle": "writingfactory.bsky.social",
+   "did": "did:plc:fga5r2cbfpssunwse6xwqlx5",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Old fashioned storyteller, bestselling #author 30+books, keynote speaker, television, film, radio. #"
+  },
+  {
+   "handle": "petchary.bsky.social",
+   "did": "did:plc:jtjjyh2folhywpgf2f2nn4in",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "I write. I read. Environmental defender. Bird fanatic. Born in London. Oxford alumna. Lived in Kings"
+  },
+  {
+   "handle": "fllics.com",
+   "did": "did:plc:c254crvo7of5knfklc6jqn33",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "Fllics \u2022 Independent media since 2019. Join us and support our work with a donation or subscription!"
+  },
+  {
+   "handle": "averyisprogressive.bsky.social",
+   "did": "did:plc:vxd7j7reg6avxl7xab6wsoaj",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "\ud83d\udc99 24 \ud83d\udc99 Hofstra University alum \ud83d\udc99 Stay informed with Avery and join the blue wave  \ud83d\udc99 For unfiltered p"
+  },
+  {
+   "handle": "thrasybulus63.bsky.social",
+   "did": "did:plc:bi23ai7iowh76q3h3u7ugwqt",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Demotikos. Democracy isn\u2019t a political system - it\u2019s a lived experience.  Fair warning: I have zero "
+  },
+  {
+   "handle": "nickshilling4dsnv.bsky.social",
+   "did": "did:plc:e2edruynwbmxcx5cyqzrihei",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Registered Nurse, Organizer, Activist, Founder of Urban Cabin Studios, and Host of Socialist News an"
+  },
+  {
+   "handle": "priveteye.bsky.social",
+   "did": "did:plc:srsuwci2e2f6khna6ysmy23y",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "I'm on Substack :-   @johnhenry362661  Life is what happens while you're making other plans   Einste"
+  },
+  {
+   "handle": "statuscoupnews.bsky.social",
+   "did": "did:plc:i5s5ryxbc5upvuqkjxqujdlm",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "News for the 99%. ON-THE-GROUND and investigative reporting covering stories the corporate media COV"
+  },
+  {
+   "handle": "meidastouch.com",
+   "did": "did:plc:xjc7mkotpenvhh6ffewkdpyn",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "The fastest growing independent news network in the world. We cover breaking news, politics, law and"
+  }
+ ]
+}
