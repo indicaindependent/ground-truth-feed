@@ -13,6 +13,12 @@ To qualify, an account must:
 ## Independent Commentary
 For openly opinionated channels and commentators who meet rules 2, 3 and 5. They are kept out of Ground Truth so it stays reporting.
 
+## OSINT
+For open-source investigators: geolocation, imagery, verification, conflict monitoring and digital forensics. The profile must state an OSINT, open-source or verification role. Rules 2, 3 and 5 apply; rule 4 does not.
+
+## Activism
+For organizers and organizing groups, including Indivisible, 50501 and No Kings chapters. The profile must state an organizing role or be a group's own account. Rules 2, 3 and 5 apply. A hashtag in a bio does not qualify an account.
+
 ## Removal
 An account is removed for: fabrication, repeated false claims left uncorrected, undisclosed paid promotion, coordinated inauthentic behavior, AI-generated material passed off as reporting, or impersonation.
 A removal note cites the rule and the evidence, and nothing else. **Appeals** are a GitHub issue, and every decision is a public pull request.

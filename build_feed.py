@@ -4,7 +4,7 @@ import json, os, time, datetime, urllib.request, urllib.parse
 API = "https://public.api.bsky.app/xrpc/"
 HOST = os.environ.get("FEED_HOST", "ground-truth-feed.pages.dev")
 OWNER = os.environ.get("FEED_OWNER_DID", "")          # Pete's DID, set in the workflow
-FEEDS = {"ground-truth": "ground-truth", "independent-commentary": "independent-commentary"}
+FEEDS = {"ground-truth": "ground-truth", "independent-commentary": "independent-commentary", "osint": "osint", "activism": "activism"}
 MAX_AGE_DAYS, PER_MEMBER, CAP = 7, 30, 150
 BAD = {"porn", "sexual", "nudity", "graphic-media", "gore", "spam", "!hide", "!warn"}
 def get(u):

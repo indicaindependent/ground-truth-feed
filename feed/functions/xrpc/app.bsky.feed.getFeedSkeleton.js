@@ -1,7 +1,7 @@
 // Serves one feed's static post list, picked by the ?feed= rkey. Read-only; no state, no keys.
 const OWNER = "did:plc:qih233gyc6kya4ovlqw7f27m"; // @indica.osintnet.uk
 const DATA = "https://raw.githubusercontent.com/indicaindependent/ground-truth-feed/feed-data/";
-const FEEDS = new Set(["ground-truth", "independent-commentary"].map(r => `at://${OWNER}/app.bsky.feed.generator/${r}`));
+const FEEDS = new Set(["ground-truth", "independent-commentary", "osint", "activism"].map(r => `at://${OWNER}/app.bsky.feed.generator/${r}`));
 export async function onRequestGet({ request, env }) {
   const u = new URL(request.url);
   const feed = u.searchParams.get("feed") || "";
