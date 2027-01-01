@@ -200,6 +200,1702 @@
     "independent-commentary"
    ],
    "reason": "The fastest growing independent news network in the world. We cover breaking news, politics, law and"
+  },
+  {
+   "handle": "indica.osintnet.uk",
+   "did": "did:plc:qih233gyc6kya4ovlqw7f27m",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "\ud83c\udf10 OSINT \u00b7 Geopolitics \u00b7 Tech \u00b7 Finance Independent media. No billionaires. No bullshit. </> https://"
+  },
+  {
+   "handle": "bellingcat.com",
+   "did": "did:plc:sb54dpdfefflykmf5bcfvr7t",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Bellingcat is a global collective uncovering facts to hold power to account. Our work is independent"
+  },
+  {
+   "handle": "shayan86.bsky.social",
+   "did": "did:plc:oaektkwkglhxs2zlts4nzuvr",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "BBC Verify senior journalist | verification, AI, disinformation, conspiracy theories, open source in"
+  },
+  {
+   "handle": "covertshores.bsky.social",
+   "did": "did:plc:75xo5ekd2voabxgr2epk6kt5",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Independent Defence Analysis, Unconventional Naval Warfare, author, submarines, #OSINT, illustration"
+  },
+  {
+   "handle": "vcdgf555.bsky.social",
+   "did": "did:plc:auy2qp35r5bkipvygsyynxca",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "OSINT, geolocations, air/sea data. Snarky AvGeek. Cites: NYT, \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439, Newsweek, The Aviationist,"
+  },
+  {
+   "handle": "larswienand.bsky.social",
+   "did": "did:plc:buuaezktxboze6nudnwqlc7x",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Leitender Redakteur Recherche bei t-online. Verifaction & OSINT. Berlin und gern im Westerwald. \u2013 Si"
+  },
+  {
+   "handle": "rebel44cz.bsky.social",
+   "did": "did:plc:5wfayst7fn7vwxmx4q2s2acg",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Military history, SCW, OSINT, space, electric cars. NATO/EU/Ukraine supporter. Oryx Blog Administrat"
+  },
+  {
+   "handle": "shipwreck75.bsky.social",
+   "did": "did:plc:u4o26nximjdtgooqshfz45zr",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "30 years experience as Intel/NATO/OSINT Analyst. Retired US Navy Intelligence Analyst. Current corpo"
+  },
+  {
+   "handle": "trbrtc.bsky.social",
+   "did": "did:plc:gwh73yelgaqpabfsvatntbnw",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Visual Investigations reporter at The New York Times. Previously with Bellingcat and Airwars. Retire"
+  },
+  {
+   "handle": "aric.bsky.social",
+   "did": "did:plc:3oh3u4fbev3zlc7vcfdazlas",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Visual Investigations at The New York Times"
+  },
+  {
+   "handle": "alisonkilling.bsky.social",
+   "did": "did:plc:anssft5emdfb2sjnjyeqnprh",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Visual investigations at the FT. Architect who won a Pulitzer."
+  },
+  {
+   "handle": "tristanl.ee",
+   "did": "did:plc:lq7mphu2t5lkqlki2spt3guy",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Journalist @decoherence.media using open sources to expose far-right networks Other bylines @belling"
+  },
+  {
+   "handle": "colborne.bsky.social",
+   "did": "did:plc:pr46lkz3rkp2yvxnvwe47ib2",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "@bellingcat.com journalist etc focused on the transnational far right. i give trainings. i take pict"
+  },
+  {
+   "handle": "koltai.bsky.social",
+   "did": "did:plc:cwtputkum3q7rtxv6fzyqu2x",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Senior investigator & Trainer @Bellingcat.com Investigating explicit non-consensual deepfakes/AI and"
+  },
+  {
+   "handle": "malachy.bsky.social",
+   "did": "did:plc:qu5u32mm3vetl7hxtdktb4za",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "I report and run projects on the Visual Investigations team at The New York Times where we collect a"
+  },
+  {
+   "handle": "meganotoole.bsky.social",
+   "did": "did:plc:2dq4suksjy2uync3s2gvpigj",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Award-winning investigative/data journalist. Senior editor @MiddleEastEye, former MENA editor @AlJaz"
+  },
+  {
+   "handle": "bradyafr.bsky.social",
+   "did": "did:plc:ppasser6cdnnozve4on7tiq4",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Data, maps, and satellite imagery \ud83d\udef0\ud83c\udf3b\ud83d\udd2d viewsfromabove.bradyafrick.com"
+  },
+  {
+   "handle": "ryanmcbeth.bsky.social",
+   "did": "did:plc:hyy2rbuynbyp26ihhhu76py4",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Author, Army Vet, OSINT Intelligence Analyst, Programmer, Cyber guy. http://Ryanmcbeth.substack.com "
+  },
+  {
+   "handle": "dfrlab.bsky.social",
+   "did": "did:plc:k4hbmlkmvgguglbtqq2q552d",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "The Atlantic Council's Digital Forensic Research Lab. Cultivating a global network of digital forens"
+  },
+  {
+   "handle": "bendobrown.bsky.social",
+   "did": "did:plc:xehuhj2n2d4ag2klqktm77fw",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Investigations & innovation with OSINT, satellites, maps and good old analysis. Tutorials: youtube.c"
+  },
+  {
+   "handle": "karenyourish.bsky.social",
+   "did": "did:plc:3yzlqqr6fdptn4kccp4dawye",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Data and visual investigations at The New York Times https://www.nytimes.com/by/karen-yourish"
+  },
+  {
+   "handle": "wammezz.bsky.social",
+   "did": "did:plc:lbynrhxpyflpiqyppnehlxob",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Environmental open-source investigations, tracking drone warfare, research based advocacy for PAX, c"
+  },
+  {
+   "handle": "cybdetective.bsky.social",
+   "did": "did:plc:x5h2ry3msnhgyzovjtaqkzc5",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Every day I write about #osint (Open Source Intelligence) tools and techniques. Also little bit abou"
+  },
+  {
+   "handle": "gaborfriesen.bsky.social",
+   "did": "did:plc:ntdbbqxwie3ud5kwlwqc3mpp",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Freelance Open Source Researcher/Journalist Former MA @Goldsmiths Forensic Architecture"
+  },
+  {
+   "handle": "osinttechniques.bsky.social",
+   "did": "did:plc:hkmdbecgqoslpewtqjzdiqf6",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "https://www.forensicosint.com/"
+  },
+  {
+   "handle": "elisethomas.bsky.social",
+   "did": "did:plc:tcjzwzam42vs57oyucwb7bkk",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Senior OSINT Investigator at @cen4infores.bsky.social. Opinions, hot takes, mistakes all my own. htt"
+  },
+  {
+   "handle": "galen.reich.me.uk",
+   "did": "did:plc:2zydc23oqatvrxbe4io2p7kd",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Bellingcat | Formerly BBC | PhD in Electrical Engineering | He/Him \ud83c\udf10 https://galen.reich.me.uk"
+  },
+  {
+   "handle": "cruickshank.bsky.social",
+   "did": "did:plc:cxbmk5zqczu4otcsicl4jtqe",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Geospatial analyst, OSINT investigator, and journalist. Investigating the intersection of climate re"
+  },
+  {
+   "handle": "dutchosintguy.bsky.social",
+   "did": "did:plc:q57sajqszncd2w3a7jqxpmsy",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Dutch guy with Open Source Intelligence & Analysis skills \u2022 OSINT \u2022 Principal Instructor @SANSInstit"
+  },
+  {
+   "handle": "pa.nton.cx",
+   "did": "did:plc:2hnbryw5nya2kriog5i2nefh",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "OSINT Specialist @ DR Verificerer (Danish Broadcasting Corporation) Prefers Signal over DM/chat: pan"
+  },
+  {
+   "handle": "scottstedman.bsky.social",
+   "did": "did:plc:euyf4mz2nnshoyvsp2rr7hmn",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Investigative journalist covering malign foreign influence in the U.S. OSINT nerd. Signal: @SMS.996"
+  },
+  {
+   "handle": "wendysiegelman.bsky.social",
+   "did": "did:plc:rkonyjxtkd77t622mtgubcew",
+   "feeds": [
+    "osint"
+   ],
+   "reason": "Independent journalist covering Trmp, kleptocracy, far-right networks, OSINT, bylines Daily Beast, G"
+  },
+  {
+   "handle": "indivisible.org",
+   "did": "did:plc:rrfwruhud4ovela3oe6isre5",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We\u2019re organizing against this fascist regime the only way that actually works \u2014 with on-the-ground, "
+  },
+  {
+   "handle": "50501movement.bsky.social",
+   "did": "did:plc:f6gfdc4j4h7jbvs64lvpq2l5",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Official Bluesky account for the #50501Movement \u274c\ud83d\udc51#NoKings 3/28 Made History!! Join the Movement > h"
+  },
+  {
+   "handle": "ezralevin.bsky.social",
+   "did": "did:plc:ryjmqqquvltpslijw3zl4fln",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Co-Exec Director of Indivisible along with Leah. Organizing with local Indivisible groups against Am"
+  },
+  {
+   "handle": "leahgreenberg.bsky.social",
+   "did": "did:plc:6waxgers6k753hgsmh2prmv7",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Co-founder and Co-Executive Director of Indivisible This account surrounds hate and forces it to sur"
+  },
+  {
+   "handle": "treyf.bsky.social",
+   "did": "did:plc:qrkyv57gmfkakkpiuc6awkoq",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Sr Digital Organizing Manager at Indivisible these several years, IndivisiUnion forever. Still @Tray"
+  },
+  {
+   "handle": "piperformissouri.bsky.social",
+   "did": "did:plc:vgoqwcb5lcn4z227mfntg5eb",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Executive Director, Blue Missouri. Grassroots organizer. Writer. Former State House nominee. Rural m"
+  },
+  {
+   "handle": "mskellymhayes.bsky.social",
+   "did": "did:plc:vq5s7pmjzrx4wqbuebz35x33",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Menominee | Organizer | Co-author of Let This Radicalize You | Hosts Movement Memos podcast | Newsle"
+  },
+  {
+   "handle": "jesscraven101.bsky.social",
+   "did": "did:plc:j3u2d3f4r4ifvdfpfkyeg42v",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Activist. Political content creator. Author of Chop Wood Carry Water Daily Actions Substack. Linktre"
+  },
+  {
+   "handle": "georgetakei.bsky.social",
+   "did": "did:plc:y4zs4cabaezzwx3bz2e5nnj2",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Husband, Actor, Activist, Uncle George to the Internet \ud83d\udd96"
+  },
+  {
+   "handle": "johnpavlovitz.bsky.social",
+   "did": "did:plc:wyx6jqc7kfp6att46juk3vc3",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Author, pastor, activist, fighter for the common good."
+  },
+  {
+   "handle": "votersoftomorrow.org",
+   "did": "did:plc:qwn7ouc4efuhrjtovxut6mzt",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We are a Gen Z-led movement that engages, educates, and represents young Americans in politics and g"
+  },
+  {
+   "handle": "fwcollaborative.bsky.social",
+   "did": "did:plc:i73szxa22bgsk4hlecbdfuc5",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Freedom Writers Collaborative is a multi-state Indivisible chapter that is truly a grassroots operat"
+  },
+  {
+   "handle": "indivisiblevent.bsky.social",
+   "did": "did:plc:i7fbjxbpvqkzzaiwrtqsw7m4",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Sign up to get our newsletter here: https://indivisibleventura.us15.list-manage.com/subscribe Learn "
+  },
+  {
+   "handle": "mn50501.bsky.social",
+   "did": "did:plc:j5x46j4czhmh2rfjvclwkgtv",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "The Minnesota chapter of the greater @50501movement.bsky.social movement!"
+  },
+  {
+   "handle": "indivisiblechicago.bsky.social",
+   "did": "did:plc:4gekmgnal7iezk6gmpak53x7",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisible Chicago is national leader in the grassroots movement to resist MAGA, advance progressiv"
+  },
+  {
+   "handle": "indivistwincities.bsky.social",
+   "did": "did:plc:uqkoqnqxpoujdqtfpk64oor2",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisible Twin Cities is a grassroots group of volunteers dedicated to increasing civic engagement"
+  },
+  {
+   "handle": "indivisiblelasvegas.org",
+   "did": "did:plc:qwnvns5offtxdal22mqd7re3",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We're the official Indivisible for Las Vegas. Follow us for the salty and the serious. Join us in th"
+  },
+  {
+   "handle": "sufa-indivisible.bsky.social",
+   "did": "did:plc:quj2sf64bah4kbhvrig6pz5j",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Speaking Up for America/Indivisible is an Indivisible group in northern Palm Beach County, FL. Nine "
+  },
+  {
+   "handle": "50501az.bsky.social",
+   "did": "did:plc:s5rybcdcfn4okpm5k55cc7cx",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Your source for 50501/Anti-Trump information in Arizona and in the world. 50501AZ.com"
+  },
+  {
+   "handle": "indivisiblegconc.bsky.social",
+   "did": "did:plc:dgiqbphzucgsakjvl4aonsaz",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Grass roots organization devoted to the ideals of democracy. Core principles are nonviolence and ser"
+  },
+  {
+   "handle": "indivisiblecortcty.bsky.social",
+   "did": "did:plc:7zqa6ioezrvl5tbvpfrvvjkk",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisible Cortland County is an independent, grassroots civic group formed by residents of Cortlan"
+  },
+  {
+   "handle": "indivisible-co.bsky.social",
+   "did": "did:plc:wdgvaqslsqdrq2nvwaajvxtz",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Building grassroots power across Colorado, and keeping our state safe from Trump's Project 2025 agen"
+  },
+  {
+   "handle": "indivisiblewhidbey.org",
+   "did": "did:plc:yc43uu5yx5gu4c76cixqyzf2",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Whidbey Island in Washington, brought together by a commitment to democracy, the Constitution, and t"
+  },
+  {
+   "handle": "indivisiblemv.bsky.social",
+   "did": "did:plc:6f5dfp2gwaey2tttmsoxlpso",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "IMV makes political activism bite-size, local, and fun in New York's Oneida and Herkimer Counties. #"
+  },
+  {
+   "handle": "indivisiblesf.bsky.social",
+   "did": "did:plc:z7j3j7nmtcnp4k3cw6t4w3c2",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "San Franciscans standing indivisible for a progressive agenda in CA-11 and -15. Also at http://sfba."
+  },
+  {
+   "handle": "indivisible-oregon.bsky.social",
+   "did": "did:plc:r3pakse3k53qpywwel7nmarx",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Our democracy is under threat, but we will not yield to fascism. Join us! Newsletter: https://www.in"
+  },
+  {
+   "handle": "the50501movement.bsky.social",
+   "did": "did:plc:p7fekvmobmp7u56oodhbgzwf",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Follow for grassroots movement info\u2728\ufe0f"
+  },
+  {
+   "handle": "seattleindivisible.bsky.social",
+   "did": "did:plc:4wsixacg7dg2ywnw43w7h462",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Progressive grassroots activist group and part of the national Indivisible movement. We are all-volu"
+  },
+  {
+   "handle": "mass50501.bsky.social",
+   "did": "did:plc:dngxg7xqz5blsnkvkmzxt3x5",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Mass50501 is the Massachusetts chapter of the 50501 movement. We are a nonpartisan pro-democracy org"
+  },
+  {
+   "handle": "indivisiblesouthoc.bsky.social",
+   "did": "did:plc:gq6eztodsbolex2j25bvadns",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisible South OC Advocating for justice through progressive values, community-driven action, and"
+  },
+  {
+   "handle": "indivisiblemetrod.bsky.social",
+   "did": "did:plc:awwkqeugbb76ra4xjxjgz5c6",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We\u2019re Indivisible Metro Detroit, a group of pissed-off citizens working to protect our voting rights"
+  },
+  {
+   "handle": "indivisiblehawaii.bsky.social",
+   "did": "did:plc:iehphxei2b2rwxfegfd6raer",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We work to protect & enhance democracy in the US & Hawai\u2018i. We engage with our elected officials at "
+  },
+  {
+   "handle": "nwsofa-indivisible.bsky.social",
+   "did": "did:plc:zlju7kt7yhk5nyk2ifqc3lmb",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Chapter of Indivisible located in the Northwest Suburbs of Chicago \u201cthe Land beyond O\u2019Hare\u201d .. We ar"
+  },
+  {
+   "handle": "50501veterans.bsky.social",
+   "did": "did:plc:u2jp5y5blhxxtem2zseis2tm",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Leveraging the unique skills and leadership experience of veterans to drive meaningful change, in su"
+  },
+  {
+   "handle": "chsindivisible.bsky.social",
+   "did": "did:plc:oxq6uuwifup6fvuq7olbclvf",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Our democracy is under threat. We will stand together and we\u2019ll fight back in defense of our rights,"
+  },
+  {
+   "handle": "indivisiblemass.bsky.social",
+   "did": "did:plc:mxdrhpin2gy3kumxhpmwxued",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "The Indivisible Massachusetts Coalition is supports the efforts of Indivisible groups and other advo"
+  },
+  {
+   "handle": "50501ga.bsky.social",
+   "did": "did:plc:v4zgvbswsdtw26oyrnar5dyk",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Defending democracy, rights & institutions. Join the movement. https://linktr.ee/gafiftyfifty.one"
+  },
+  {
+   "handle": "indivisibleuppercape.org",
+   "did": "did:plc:fuli7r64hzvkjljidb7x6jrn",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Uniting our Cape Cod communities of Sandwich, Bourne & Mashpee to grow grassroots power while holdin"
+  },
+  {
+   "handle": "indivisiblenaz.bsky.social",
+   "did": "did:plc:gvxmhmaqckflmawza47ej7ki",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisible group based in Flagstaff, AZ. We are a progressive action -oriented community. We will o"
+  },
+  {
+   "handle": "indivisiblenoco.com",
+   "did": "did:plc:b4swyecbvldmqj7c24xukzte",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "https://linktr.ee/indivisiblenoco Our mission is to promote the election of progressive Colorado rep"
+  },
+  {
+   "handle": "indivisiblerahway.bsky.social",
+   "did": "did:plc:nvmc5q364uicjvifionblqre",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "A local Indivisible group based in Rahway, NJ / Union County NJ7, our focus is on building progressi"
+  },
+  {
+   "handle": "lafayetteindivisible.com",
+   "did": "did:plc:3kfakg43v53a7mgf5nahaeh3",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We stand united in civic engagement to restore the heart of our democracy as a diverse and respectfu"
+  },
+  {
+   "handle": "50501oc.bsky.social",
+   "did": "did:plc:hcgtfmtnxwhl5u3buymukljx",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "\ud83c\udf4a Orange County CA chapter of 50501 - a nonpartisan, peaceful, decentralized grassroots political mo"
+  },
+  {
+   "handle": "indivisiblecs.bsky.social",
+   "did": "did:plc:fdhvruqdjcb2mm7c3w4rvn3n",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisible Colorado Springs aims to empower and amplify the voice of the Colorado Springs community"
+  },
+  {
+   "handle": "indivisiblecville.bsky.social",
+   "did": "did:plc:jpeamiwujobl7uxgywxykare",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Rooted in hope, action, and collective power, we organize, educate, and mobilize community members t"
+  },
+  {
+   "handle": "indivisibledallas.bsky.social",
+   "did": "did:plc:ucpbsjhokl6mde3guxdnxijp",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Fighting oligarchs & fascists since 2017. Building Community: Connected to people\u2014Informed by facts\u2014"
+  },
+  {
+   "handle": "wakencindivisible.bsky.social",
+   "did": "did:plc:mmadod25remgyuasvjd4zebk",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisible group in Wake County NC"
+  },
+  {
+   "handle": "indivisiblebux.bsky.social",
+   "did": "did:plc:kg337xqbxe6bhqqeuo6jrz2u",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We are Indivisible, a resistance group in the swing district of Bucks County, Pennsylvania. We are f"
+  },
+  {
+   "handle": "ocindivisible.bsky.social",
+   "did": "did:plc:tsp33l3kggxvph25kca22umn",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Orange County, CA grassroots, non-partisan, action-oriented coalition of local groups. Pro-democracy"
+  },
+  {
+   "handle": "wctindivisible.bsky.social",
+   "did": "did:plc:cbyz2hoaqe7ijfnwr3ehknh5",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Founded in November of 2016, we are a group of activist therapists in Westchester County, NY focused"
+  },
+  {
+   "handle": "indivisible-isbla.bsky.social",
+   "did": "did:plc:o2xsj5qerk7jnzqrxdm62vcc",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We are a left-of-center \u201cbig-tent\u201d organization from the South Bay of Los Angeles County. We welcome"
+  },
+  {
+   "handle": "indivisiblercsd.bsky.social",
+   "did": "did:plc:ramwuexhl7oy2plaallkr54a",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "#indivisible #SouthDakota #IndivisibleRapidCity #NoKings indivisiblerapidcity.org https://www.facebo"
+  },
+  {
+   "handle": "indivisible49.com",
+   "did": "did:plc:fa2mdbpch4sdxai7ifwa7qyt",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Grassroots political group in California\u2019s 49th congressional district (San Diego north county and s"
+  },
+  {
+   "handle": "indivisible-adk.bsky.social",
+   "did": "did:plc:wo2pcefdympoqpx4cn2r6njm",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "#ICEOut4Good We are a local chapter of INDIVISIBLE, active in Saratoga, Warren, and Washington count"
+  },
+  {
+   "handle": "50501arkansas.bsky.social",
+   "did": "did:plc:x6rsbexreaxybe4lemlpd35y",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "ARX/501 Exchanging the system for a new one. Agitate. Educate. Organize. Liberation through any mean"
+  },
+  {
+   "handle": "indivisiblechesco.bsky.social",
+   "did": "did:plc:s7gamxry34iyc7o67c7custr",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We are your Chester County, PA chapter of the national Indivisible movement, which started in 2017 t"
+  },
+  {
+   "handle": "indivisibleononcty.bsky.social",
+   "did": "did:plc:fwcontyyeutf5lupuitcbvfm",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Resisting the Trump agenda in Central New York. Formerly Indivisible NY-24. Rep. Mannion (NY22): 315"
+  },
+  {
+   "handle": "coin-indivisible.bsky.social",
+   "did": "did:plc:mjofe4eylao65saoia3nvigb",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "COIN - Consolidated Oregon Indivisible Network is made up of Indivisible groups from across Oregon t"
+  },
+  {
+   "handle": "nrvindivisible.bsky.social",
+   "did": "did:plc:zjwdxqmi5ah4kpj2r6ve4zen",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Local chapter of Indivisible (indivisible.org) in Southwest Virginia\u2019s New River Valley, in Montgome"
+  },
+  {
+   "handle": "indivisibleyolo.bsky.social",
+   "did": "did:plc:isatrmnd4n7fi2ydqvnoofoz",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Inspired by the Indivisible Guide and A Practical Guide to Democracy on the Brink. Indivisibleyolo.o"
+  },
+  {
+   "handle": "indivisiblehc.bsky.social",
+   "did": "did:plc:usnuljmnqkjo66o77f3uyyq5",
+   "feeds": [
+    "activism"
+   ],
+   "reason": " #Democracy #Freedom #Indivisible #NC #NorthCarolina #Persist #Resist #Boone #AlleghanyCounty #AsheC"
+  },
+  {
+   "handle": "indivisibleil.bsky.social",
+   "did": "did:plc:knycxlw3o7dvdpmm3lyc5lfc",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "https://www.indivisibleillinois.org/"
+  },
+  {
+   "handle": "indivisibleknox.bsky.social",
+   "did": "did:plc:shdcqkur6zktv3qor6kanzsk",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisible Knoxville is a movement utilizing constituent numbers to act as a conscience and moral g"
+  },
+  {
+   "handle": "indivisibleeb.bsky.social",
+   "did": "did:plc:6aow3de3wnxutrl4bmeo7ato",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisible Chapter for the San Francisco East Bay Area. Join us at www.indivisibleeb.org!"
+  },
+  {
+   "handle": "indivisiblesb.bsky.social",
+   "did": "did:plc:2zgtn4kwjqzj7lzrxheqktl4",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisible Santa Barbara is part of the nationwide Indivisible movement, with a mission to elect pr"
+  },
+  {
+   "handle": "wjccindivisible.bsky.social",
+   "did": "did:plc:hpunjleargo7kmhbmy63rejk",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "\"These are the times that try men's souls.\" from Thomas Paine, pamphlet titled \"The American Crisis\""
+  },
+  {
+   "handle": "indivisiblesantafe.org",
+   "did": "did:plc:veovsyu4va3x7tjf375bo6jl",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Working to Restore Democracy to the American People"
+  },
+  {
+   "handle": "indivisiblebangor.org",
+   "did": "did:plc:c4o2vaalki2qgmekvrzmguix",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Our mission is to promote social justice and democracy, including equal protection under the law and"
+  },
+  {
+   "handle": "indivisiblehocomd.bsky.social",
+   "did": "did:plc:44szmwf6jsxrepkfootoh32p",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Citizens action group, part of @IndivisibleTeam network, working towards a more just, equitable, pla"
+  },
+  {
+   "handle": "savindivisible.bsky.social",
+   "did": "did:plc:yxuksmfm5yjo6ev6asnayqki",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Savannah Indivisible, formerly Coastal Georgia for Democracy, is a progressive, grassroots group fig"
+  },
+  {
+   "handle": "indivisibledupage.bsky.social",
+   "did": "did:plc:7e44kuawjbtmonnrqktueygs",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "You want to protect democracy. We do, too. Let\u2019s take action together. https://www.indivisibledupage"
+  },
+  {
+   "handle": "eastvalleyindivisibles.com",
+   "did": "did:plc:qsl25b2bre7pkkuqq2ehqq6t",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "East Valley Indivisibles has effectively pushed for local, state, and national change. We organize a"
+  },
+  {
+   "handle": "indivisibleaa.bsky.social",
+   "did": "did:plc:4joyb37cehwukjc7aqtwcink",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "https://alexandriaindivisible.com/ Taking positive progressive action in Alexandria, Minnesota. Conn"
+  },
+  {
+   "handle": "4riversindivisible.bsky.social",
+   "did": "did:plc:z4eqc7vj3pygyulrv3ucmi4i",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Small but persistent Indivisible group located in the Four Rivers (the Mississippi, Ohio, Tennessee,"
+  },
+  {
+   "handle": "dpindivisible.bsky.social",
+   "did": "did:plc:mmf7mojzf7tpkzdr7qr2pbud",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Grassroots political organization in north Phoenix Desertprogressives.org"
+  },
+  {
+   "handle": "nh50501.bsky.social",
+   "did": "did:plc:33zpbvw7k2vf3hqkj25gaklq",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We are dedicated to empowering NH residents by staying informed. Party unaffiliated, we vote in soli"
+  },
+  {
+   "handle": "indivisiblemadison.bsky.social",
+   "did": "did:plc:tzvzbxoce7aasmbuqrjie3ki",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisible Madison East is a chapter of the national Indivisible movement. Join the resistance in n"
+  },
+  {
+   "handle": "indivisibleav.bsky.social",
+   "did": "did:plc:hl3nppzyuqlc4sq7kvmoiekg",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Utilizing congressional advocacy and local activism to save democracy. We/our/ours. All roads to DC "
+  },
+  {
+   "handle": "sjnowindivisible.bsky.social",
+   "did": "did:plc:izqjoeze6wvmrabxof7yguqm",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Nonprofit organization \ud83d\udc65 indivisibleteam south jersey chapter: fighting for unity + justice! \ud83d\udc8c south"
+  },
+  {
+   "handle": "indivisiblemontmd.bsky.social",
+   "did": "did:plc:23ukxwelgcz6x45cn3nkbesk",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Works in Montgomery County, MD in defense of diversity, inclusion, fairness, transparency and the em"
+  },
+  {
+   "handle": "roanokeindivisible.bsky.social",
+   "did": "did:plc:bfes3kimjzdpqlwa5vl2skwy",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Roanokeindivisible.org"
+  },
+  {
+   "handle": "indivisiblennv.bsky.social",
+   "did": "did:plc:kinjdg22aklon3tmhmh4rows",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "An active local branch of INDIVISIBLE, we welcome people in Northern NV with shared values and goals"
+  },
+  {
+   "handle": "jh-indivisible.bsky.social",
+   "did": "did:plc:fklyzpigvo7y7lk72ucy5ge7",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisible group in Jackson Heights, Queens, NYC. We stand together and fight in defense of our rig"
+  },
+  {
+   "handle": "indivisiblealbany.org",
+   "did": "did:plc:wjsuxxoftbcgp5z7ljxglnpe",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisible Albany is a grassroots group dedicated to progressive change, civic engagement, and loca"
+  },
+  {
+   "handle": "nycd16-indivisible.bsky.social",
+   "did": "did:plc:6cul2djh2zjlrwkppvpqic3d",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisible group for the Lower East Hudson; Yonkers, Rivertowns, Northwest Bronx, Riverdale, and an"
+  },
+  {
+   "handle": "indivisiblesaukpr.bsky.social",
+   "did": "did:plc:efddvemtkxgddskqhrt6u2zt",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Grassroots group, part of the nationwide Indivisible movement"
+  },
+  {
+   "handle": "50501alabama.bsky.social",
+   "did": "did:plc:wsad7cv27wmghto4xg4s3p76",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "50 PROTESTS - 50 STATES - 1 MOVEMENT Get involved: https://linktr.ee/alabama50501"
+  },
+  {
+   "handle": "indivisiblehouston.bsky.social",
+   "did": "did:plc:k7ck7suhzpt6azo4f35sabyw",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Defend Houston and Harris County from state overreach! Volunteer/donate/connect @ http://indivisible"
+  },
+  {
+   "handle": "indivisibleosco.bsky.social",
+   "did": "did:plc:s46jfzij2tqixxxv3paptiks",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We are a community action group in Oswego County New York, US Congressional District #NY24. We are c"
+  },
+  {
+   "handle": "indivisibleavl.bsky.social",
+   "did": "did:plc:nx75ypfzxtsm6vfgzzh53dzl",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We are a progressive non-partisan community action group focused on voter engagement, empowerment an"
+  },
+  {
+   "handle": "indivisiblewhills.bsky.social",
+   "did": "did:plc:xc5gzler5x2levia6ivjwixd",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Western Allegheny County, PA. Engaging volunteers in local state and federal campaigns, educating ou"
+  },
+  {
+   "handle": "indivisnaperville.bsky.social",
+   "did": "did:plc:ksxm2tzthzl7v2qbllwttog3",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Resisting MAGA since 2017. Aut cum scuto aut in scuto. Find all our links (other social media sites,"
+  },
+  {
+   "handle": "indivisibleply.bsky.social",
+   "did": "did:plc:bdr53mi77p65veualetpsitw",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Plymouth, MA Indivisible group standing together for the rights of All."
+  },
+  {
+   "handle": "kzooindivisible.bsky.social",
+   "did": "did:plc:k27lew6spwm2rvjq7lvwrenn",
+   "feeds": [
+    "activism"
+   ],
+   "reason": ""
+  },
+  {
+   "handle": "tompkindivisible.bsky.social",
+   "did": "did:plc:gvimq43fbfvpym73mrf7tq6e",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Mobilizing for democracy in Central New York. \u274c\ud83d\udc51 https://indivisibletompkins.org"
+  },
+  {
+   "handle": "indivisibleulster.bsky.social",
+   "did": "did:plc:55sfvbxtts735wzxsyogave5",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We are a pro-democracy group organizing locally since 2016 in NY18 and NY19 and using the NEW Indivi"
+  },
+  {
+   "handle": "lrindivisible.bsky.social",
+   "did": "did:plc:4hhcygsu3ixrhhy7fln42b3x",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We are here working to save Democracy (of the people, by the people and for the people) from the ass"
+  },
+  {
+   "handle": "indivisibletulsaok.bsky.social",
+   "did": "did:plc:mtpoza5wwiyhqgd6egplk6gn",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Working for equal opportunity and fair treatment for ALL Tulsa County residents. If you\u2019re a Tulsan,"
+  },
+  {
+   "handle": "indivisiblemhk.bsky.social",
+   "did": "did:plc:4vvgtmsbmupnmi6qxajsfxnl",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Grassroots progressive coalition based in Manhattan, KS \ud83c\udf3b https://imhk.org/"
+  },
+  {
+   "handle": "indivisiblewashco.bsky.social",
+   "did": "did:plc:ngyj2mtr5f5urixqf7rzjadt",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Are you ready to #resist? We are Pro-Democracy Activists raising awareness of the authoritarian and "
+  },
+  {
+   "handle": "indivisiblega10.bsky.social",
+   "did": "did:plc:uqfnz4ncmkzshgoppiv4my3p",
+   "feeds": [
+    "activism"
+   ],
+   "reason": ""
+  },
+  {
+   "handle": "50501cos.bsky.social",
+   "did": "did:plc:f2cyrxc6hbxzopwl6ldtdrey",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We don\u2019t just live in Colorado Springs\u2014we believe in it. And freedom, justice, and unity for all. Fa"
+  },
+  {
+   "handle": "indivisibleegt.com",
+   "did": "did:plc:glp7se3rqfblzt65dyz4on47",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Illinois grassroots group advocating for progressive policies. We fight for equality, human rights, "
+  },
+  {
+   "handle": "indivisible-outcry.bsky.social",
+   "did": "did:plc:ja5zz7uskzlxsxmcgloav76l",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We are an Indivisible group based in Clarion County, Pennsylvania. Our mission is to oppose MAGA ext"
+  },
+  {
+   "handle": "indivisibleskagit.org",
+   "did": "did:plc:ogynevocoeafpbudoxspniyj",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We are Indivisible's Skagit County, Washington chapter."
+  },
+  {
+   "handle": "indivisibleabroad.bsky.social",
+   "did": "did:plc:mblvaexbfziguobovzty7gye",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Network of individuals and groups fighting for democracy & against fascism. https://indivisibleabroa"
+  },
+  {
+   "handle": "indivisiblecgwnc.bsky.social",
+   "did": "did:plc:ojqvxe76vgc4tt434rmcnqi2",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We are a group of citizens from Jackson County in WNC working together to promote progressive soluti"
+  },
+  {
+   "handle": "indivisiblebozeman.bsky.social",
+   "did": "did:plc:ieunmsdkljmrvcnjcoh7q74e",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Your neighbors in Bozeman. Non-partisan. Against Project 2025; hard no on authoritarianism/fascism; "
+  },
+  {
+   "handle": "indivisiblefire.bsky.social",
+   "did": "did:plc:igiy3suptr2nftoneee6cdpi",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We are a local political action group based in the Firelands District of north central Ohio. The int"
+  },
+  {
+   "handle": "indivisibletacoma.bsky.social",
+   "did": "did:plc:ejpk4el7bapylok3zh7vi5jj",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "WA \ud83c\udf32 Taking positive effective action for good government. Part of a national movement for Democracy"
+  },
+  {
+   "handle": "indivisiblesedona.bsky.social",
+   "did": "did:plc:7xa62gl3rktwbh326vfold4z",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisible leader, activist, march leader. Fighting: Immigration, LGBTQ+, Climate, Messaging, Candi"
+  },
+  {
+   "handle": "indivisiblealaska.bsky.social",
+   "did": "did:plc:apfkglmlbd3o7hoeze256acm",
+   "feeds": [
+    "activism"
+   ],
+   "reason": ""
+  },
+  {
+   "handle": "indivisiblemissoula.org",
+   "did": "did:plc:4thkfodbwfmhqrzmgslpjf6a",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Building progressive grassroots power & holding members of congress accountable. Democracy Defenders"
+  },
+  {
+   "handle": "indivisible5al.bsky.social",
+   "did": "did:plc:bt7vruttgzow7bqcbwgt4u37",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Organization founded on the belief that the next few years depend on Americans across the country. h"
+  },
+  {
+   "handle": "indivisibleuws.bsky.social",
+   "did": "did:plc:5wfzdvelkit45zytgfya3lcf",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Working hard on the upper west side of Manhattan to save our democracy \ud83d\udc4a"
+  },
+  {
+   "handle": "indivisiblenola.org",
+   "did": "did:plc:xjkaq2br6ziuyuln3ix43xw5",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "New Orleans chapter of the National Indivisible Project, a social movement driven by a shared vision"
+  },
+  {
+   "handle": "standindivisible.bsky.social",
+   "did": "did:plc:i2pns5cqamclr65chuuag3p4",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Stand Indivisible AZ is a grassroots organization in Scottsdale, Arizona. We are affiliated with Nat"
+  },
+  {
+   "handle": "indivisbatonrouge.bsky.social",
+   "did": "did:plc:gfmtytyumnxkig6zp2ecfs7v",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We're the Baton Rouge, Louisiana chapter of @indivisible.org. We organize people in the capital city"
+  },
+  {
+   "handle": "indivisiblefredmd.bsky.social",
+   "did": "did:plc:ypsotexasvecmwt4rcbitwp3",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Frederick United: Protecting Rights, Preserving Democracy"
+  },
+  {
+   "handle": "indivisibleggr.bsky.social",
+   "did": "did:plc:ckqchfka6letfszcovg2dlqi",
+   "feeds": [
+    "activism"
+   ],
+   "reason": ""
+  },
+  {
+   "handle": "50501arvada.bsky.social",
+   "did": "did:plc:nlhnmvdhkmdue2rhfd75vsx3",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Organizing to protect the Constitution right here in #Arvada, #Colorado, U.S.A. Fiftyfifty.one Provi"
+  },
+  {
+   "handle": "50501nnv.bsky.social",
+   "did": "did:plc:3mus3kbue2e2odkv7djzwvbj",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Use our linktr.ee to follow us on all your favorite socials! And links to our upcoming events. https"
+  },
+  {
+   "handle": "indivisible01027.bsky.social",
+   "did": "did:plc:4e2k5on76ghsbcc2mluih7dt",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "We're Indivisible Easthampton MA, a grassroots group of volunteers committed 2 defeating Trump GOP a"
+  },
+  {
+   "handle": "indivisiblekitsap.bsky.social",
+   "did": "did:plc:ds42rtg27rkr5ydnblamzftp",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Working to save our Democracy for all! https://indivisiblesouthkitsap.org Join us! Port Orchard & So"
+  },
+  {
+   "handle": "50501southflorida.bsky.social",
+   "did": "did:plc:zl5jdupa3bxwcgqwzfqao2cj",
+   "feeds": [
+    "activism"
+   ],
+   "reason": ""
+  },
+  {
+   "handle": "indivisiblepaloaltoplus.org",
+   "did": "did:plc:trrbqctzqnsptmovifcteloc",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Combining grassroots activism with joy. IPA+ is a diverse, action-oriented community defending democ"
+  },
+  {
+   "handle": "indivisiblelcnm.bsky.social",
+   "did": "did:plc:ba6kj4775z2km2mr4ubxuvox",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "The official BlueSky account for Indivisible Las Cruces, NM Indivisiblelcnm.org"
+  },
+  {
+   "handle": "50501sf.bsky.social",
+   "did": "did:plc:nss35fzs5pmughkn2enuoyax",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Official 50501 San Francisco and Bay Area. https://linktr.ee/50501sf"
+  },
+  {
+   "handle": "50501mississippi.bsky.social",
+   "did": "did:plc:mznoqdohojgl4audowyso6ho",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "50 protests. 50 states. 1 movement. Join us in the fight to uphold the Constitution and end executiv"
+  },
+  {
+   "handle": "indivisible455.bsky.social",
+   "did": "did:plc:5arvhhait5mqanbvouxudso6",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "A motivated group of coastal Angelenos committed to defending democracy. We champion fundamental hum"
+  },
+  {
+   "handle": "indivisiblelowell.bsky.social",
+   "did": "did:plc:e33vpua56ew76ibkdjsjmiaq",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Greater Lowellians working together to protect democracy. Check out our website for our next meeting"
+  },
+  {
+   "handle": "50501monterey.bsky.social",
+   "did": "did:plc:hkx4fj3cv3ulfeh2fjdlxtt6",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "A peaceful, decentralized grassroots movement to uphold democracy and constitutional governance. Fol"
+  },
+  {
+   "handle": "indivisshorelinewa.bsky.social",
+   "did": "did:plc:as4y4zqwdkrc4plgdflymfzi",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Our group works to identify, support and perform actions most likely to limit harm from this adminis"
+  },
+  {
+   "handle": "indivisibleslt.bsky.social",
+   "did": "did:plc:y6weftexrwnecloo3ucnufva",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Don't back down to bullies! Stand up, fight back"
+  },
+  {
+   "handle": "indivisiblenempls.bsky.social",
+   "did": "did:plc:dzbznmsm43nyanshrlsh7i3r",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Organizer fighting for democracy with other peaceful volunteers dedicated to increasing civic engage"
+  },
+  {
+   "handle": "50501santacruz.bsky.social",
+   "did": "did:plc:5k3sofm3e2s4liljl4zrnval",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Official Bluesky Account for 50501 Santa Cruz We need volunteers! To get involved: https://50501sant"
+  },
+  {
+   "handle": "indivisiblequeens.bsky.social",
+   "did": "did:plc:bupml6g2fsofaclhsfqilphj",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Email us at queensindivisible@gmail.com to join our community! Click the link for events and more! h"
+  },
+  {
+   "handle": "indivisibletlh.bsky.social",
+   "did": "did:plc:7s4h6f7csz3bao4ob2nhp6zr",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Progressive grassroots organization mobilizing since 2017 to defend social, environmental and econom"
+  },
+  {
+   "handle": "indiviswestquabbin.bsky.social",
+   "did": "did:plc:bmzvkwupgfl32xt7o4owf5uk",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Peaceful, patriotic, pro-democracy grassroots activists grounded in Amherst Area, Eastern Franklin C"
+  },
+  {
+   "handle": "indivisiblejoplin.bsky.social",
+   "did": "did:plc:hmdow756ms6dt453ekmukior",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Strengthening our community through nonviolent advocacy, mutual aid, and civic education that empowe"
+  },
+  {
+   "handle": "50501connecticut.bsky.social",
+   "did": "did:plc:lromijc3leim45auupsn45h7",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "An unofficial account dedicated to the #50501 movement in Connecticut and other pro-democracy, anti-"
+  },
+  {
+   "handle": "snocoindivisible.bsky.social",
+   "did": "did:plc:xoeaq3pgwpqxeecnuebxouw4",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Since 2017, we are a dedicated group of activists who have worked tirelessly to safeguard a democrac"
+  },
+  {
+   "handle": "ridgecrest-50501.bsky.social",
+   "did": "did:plc:jkg5hqovb35vst5he3u2ob57",
+   "feeds": [
+    "activism"
+   ],
+   "reason": ""
+  },
+  {
+   "handle": "cooponindivisible.bsky.social",
+   "did": "did:plc:uwpmuzkqapuxybwvmdgzobcg",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Official BlueSky account for the Cooperstown-Oneonta NY Indivisible chapter. https://cooperstownoneo"
+  },
+  {
+   "handle": "50501satx.bsky.social",
+   "did": "did:plc:sgmljkq5shfg2d4qcs7xuylt",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Welcome to the official page of 50501 for the San Antonio region! #buildtheresistance #nokings #5050"
+  },
+  {
+   "handle": "indivisiblearizona.org",
+   "did": "did:plc:73o3v5kafk57qu2rkdqxe7df",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisible Arizona is a statewide network of 60+ grassroots groups protecting democracy and holding"
+  },
+  {
+   "handle": "indivisible-eugspr.bsky.social",
+   "did": "did:plc:qlazl5c7xscjmojx3ejxyz7q",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Official Bsky account for the Indivisible chapter in Eugene, Oregon and surrounding areas. ORCD4. ht"
+  },
+  {
+   "handle": "peoriail50501.bsky.social",
+   "did": "did:plc:tcvi563cjv2mfi76do2dta5o",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "50501 Movement is a grassroots coalition committed to unity and justice for all! https://linktr.ee/P"
+  },
+  {
+   "handle": "50501binghamton.bsky.social",
+   "did": "did:plc:kjb2mn7i5invcfbzbr4g7zvm",
+   "feeds": [
+    "activism"
+   ],
+   "reason": ""
+  },
+  {
+   "handle": "indivisible97068.bsky.social",
+   "did": "did:plc:bvflepqbl6lgmcf4mc6qyndg",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisible West Linn is a local Indivisible chapter in Oregon. We are neighbors committed to provid"
+  },
+  {
+   "handle": "orlando50501.bsky.social",
+   "did": "did:plc:sdi46hq5e5scs45zho6hhwnd",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Links for Social Media, Community Calendar, Email alerts, and more below\u2b07\ufe0f linktr.ee/Orlando.50501 l"
+  },
+  {
+   "handle": "50501kansascity.bsky.social",
+   "did": "did:plc:viyxo4nfklydzrs6ubnzigte",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Fighting for Democracy and the people. Find us: https://linktr.ee/KansasCity50501"
+  },
+  {
+   "handle": "indivisibletn.org",
+   "did": "did:plc:syu62b7zznmc5ynma2j3cglm",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Indivisibletn.org https://linktr.ee/indivisibletn.org This is the official and only account for Indi"
+  },
+  {
+   "handle": "50501stlouis.bsky.social",
+   "did": "did:plc:7bdtnpmmbzx6cvdckcboarxi",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Official Page of 50501 St. Louis. \ud83c\udf3f Grassroots movement for constitutional rights and social justice"
+  },
+  {
+   "handle": "nebraska50501.bsky.social",
+   "did": "did:plc:646f5x2ryqtbpnigkmkalvrh",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "Part of the 50501 Movement. https://linktr.ee/Nebraska50501?utm_source=linktree_admin_share"
+  },
+  {
+   "handle": "bham50501.bsky.social",
+   "did": "did:plc:4hfqntylbfk2jhvfogpikatv",
+   "feeds": [
+    "activism"
+   ],
+   "reason": "https://linktr.ee/birmingham50501official 50 PROTESTS - 50 STATES - 1 MOVEMENT Birmingham, AL chapte"
+  },
+  {
+   "handle": "50501bend.bsky.social",
+   "did": "did:plc:lbav4xu3xcue3k4iiyids4sv",
+   "feeds": [
+    "activism"
+   ],
+   "reason": ""
+  },
+  {
+   "handle": "marisakabas.bsky.social",
+   "did": "did:plc:ejihld4sywvvqwe67cdkn4jq",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "Independent journalist, The Handbasket Email: marisa@thehandbasket.co Signal: marisakabas.04"
+  },
+  {
+   "handle": "kyledcheney.bsky.social",
+   "did": "did:plc:euynv325eix7glyek377orak",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "Senior legal affairs reporter at POLITICO with a focus on democracy, the balance of power and the cl"
+  },
+  {
+   "handle": "kenklippenstein.bsky.social",
+   "did": "did:plc:4k6dakv7cskxttdvfpzadq7e",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "Independent journalist. Send tips via Signal: 202-510-1268. Join my newsletter \ud83d\udc47\ud83d\udc47\ud83d\udc47 kenklippenstein.s"
+  },
+  {
+   "handle": "jkbjournalist.bsky.social",
+   "did": "did:plc:3atm4bo356zlo5avha3bqbin",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "Miami Herald Investigative journalist, author of \"Perversion of Justice: The Jeffrey Epstein Story.\""
+  },
+  {
+   "handle": "brandyzadrozny.bsky.social",
+   "did": "did:plc:zha4tsu7otgnojc7uoxhjmkr",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "Reporter lady @ms.now Signal username: brandyzadrozny.53 brandy.zadrozny@ms.now"
+  },
+  {
+   "handle": "ryanjreilly.com",
+   "did": "did:plc:bkmfse64kqf3yjoqdcs65qto",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "@nbcnews.com Senior Justice reporter, ebike guy. Read my stuff: http://ryanjreilly.com/ Order my boo"
+  },
+  {
+   "handle": "kfile.bsky.social",
+   "did": "did:plc:kypbxp7rhw7q2dfa4fr7f6i6",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "CNN investigative reporter. Kfile founder. Co- founder of the Team Beans Infant Brain Tumor Fund. Th"
+  },
+  {
+   "handle": "sahilkapur.bsky.social",
+   "did": "did:plc:ihpglfqq3dapqjmwl2ntktil",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "Senior National Political Reporter, NBC News Capitol Hill, elections, Formula 1 \ud83c\udfdb\ufe0f\ud83d\uddf3\ufe0f\ud83c\udfc1 Signal: sahilk"
+  },
+  {
+   "handle": "willsommer.bsky.social",
+   "did": "did:plc:42xlmrvggulmnmlhsszfebku",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "Senior reporter at The Bulwark. Email: sommer - at- thebulwark.com. Signal: willsommer.38"
+  },
+  {
+   "handle": "pickardje.bsky.social",
+   "did": "did:plc:vqka4tmwebdtqdtt63jbnx4v",
+   "feeds": [
+    "ground-truth"
+   ],
+   "reason": "Deputy political editor, Financial Times. Also amateur iphone photographer and some-time musician."
+  },
+  {
+   "handle": "atrupar.com",
+   "did": "did:plc:4llrhdclvdlmmynkwsmg5tdc",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Independent journalist, SnapStream brand ambassador, and publisher of the Public Notice newsletter h"
+  },
+  {
+   "handle": "angrystaffer.bsky.social",
+   "did": "did:plc:qxudeqrdbv6676vzjssrhllo",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Not a WH Staffer | Politics, NatSec, and Snark - Your Mileage May Vary | Subscribe to my Patreon new"
+  },
+  {
+   "handle": "jamellebouie.net",
+   "did": "did:plc:nvfposmpmhegtyvhbs75s3pw",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "The real jbouie. Columnist for the New York Times Opinion section. Co-host of the Unclear and Presen"
+  },
+  {
+   "handle": "muellershewrote.com",
+   "did": "did:plc:x4g4laxkmsrczwvnvbbgsm7g",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Owner of MSW Media, host of The Daily Beans, UnJustified, and Cleanup on Aisle 45 podcasts. #Legumin"
+  },
+  {
+   "handle": "gtconway.bsky.social",
+   "did": "did:plc:4lx6nur5wstwoc4wtgj56kyu",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Recovering lawyer | Owned by a Pembroke Corgi | Host of Psycho Politics pod and contributor, @TheBul"
+  },
+  {
+   "handle": "briantylercohen.bsky.social",
+   "did": "did:plc:vocg5apjrlm7dfptvy6qbrfy",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Political commentary. Over 3 billion views on YouTube. #1 NYT bestselling author. Past: MSNBC https:"
+  },
+  {
+   "handle": "katiephang.bsky.social",
+   "did": "did:plc:2hltimymy65zl5ba7ifsq3qr",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Truth-Teller | Independent Journalist and Legal Analyst | Trial Lawyer | @katiephang on Substack, In"
+  },
+  {
+   "handle": "jojofromjerz.bsky.social",
+   "did": "did:plc:neno2ingf4j4rs2fof4giall",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Hey, it\u2019s me\u2026 JoJoFromJerz! (My real name is Jo Carducci btw). I\u2019m a mom, a podcaster, a writer, a l"
+  },
+  {
+   "handle": "mollyjongfast.bsky.social",
+   "did": "did:plc:oqr5mp25r7z3vfr3igeerxbw",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Host of the Fast politics podcast, contributing Writer at The New York Times opinion and MSNBC. Subs"
+  },
+  {
+   "handle": "stevenbeschloss.bsky.social",
+   "did": "did:plc:feobw43ezgemam6r6zvfzp42",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Writer, journalist, filmmaker, professor. Pro-democracy advocate: Not capitulating. Author of Lee Ha"
+  },
+  {
+   "handle": "juddlegum.bsky.social",
+   "did": "did:plc:7prh6raya2ntwnpyzte5u5hc",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "I write Popular Information, an independent newsletter dedicated to accountability journalism. | jud"
+  },
+  {
+   "handle": "katmabu.bsky.social",
+   "did": "did:plc:ats4shmeia7i7ildqm3denmd",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Former congressional candidate and journalist trying to change politics for good :) | www.kapow.work"
+  },
+  {
+   "handle": "jimacosta.bsky.social",
+   "did": "did:plc:usbulziv4ck5omo2bf32hpc4",
+   "feeds": [
+    "independent-commentary"
+   ],
+   "reason": "Independent Journalist. Host of \u201cThe Jim Acosta Show\u201d on Substack, YouTube and Apple Podcasts: Forme"
   }
  ]
 }

@@ -6,6 +6,8 @@
 |---|---|
 | **Ground Truth** | Original reporting, on-the-ground work, research and open-source intelligence, with evidence attached |
 | **Independent Commentary** | Independent commentators and opinion channels, kept separate so Ground Truth stays reporting |
+| **OSINT** | Open-source investigators: geolocation, imagery, verification and conflict monitoring |
+| **Activism** | Organizers and organizing groups, including Indivisible, 50501 and No Kings chapters |
 
 ## How it works
 
